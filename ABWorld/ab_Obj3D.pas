@@ -621,8 +621,8 @@ begin
       ab_Obj3D_Texture := false;
     end;
     //    GR_lpDev.SetRenderState(D3DRS_EDGEANTIALIAS,DWORD(true));
-    if GR_lpDev.DrawIndexedPrimitive({D3DPT_LINESTRIP}un.FType, 0, 1{un.FVerCnt }{-755},
-      un.FVerIndex, un.FCnt) <> D3D_OK then
+    //if GR_lpDev.DrawIndexedPrimitive({D3DPT_LINESTRIP}un.FType, 0, 1{un.FVerCnt }{-755},un.FVerIndex, un.FCnt) <> D3D_OK then
+    if GR_lpDev.DrawIndexedPrimitive(un.FType, 0, FVerCnt, un.FVerIndex, un.FCnt) <> D3D_OK then
       EError('TabObj3D Draw');
     un := un.FNext;
   end;
