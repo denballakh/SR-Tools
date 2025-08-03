@@ -745,9 +745,9 @@ begin
 
   ActiveControl := nil;
 
-  if (VK_MBUTTON in Button) then begin
+  //if (VK_MBUTTON in Button) then begin
 
-  end;
+  //end;
 
   if (ssRight in Shift) then
     if (WorldUnit_Sel <> nil) and (PickUnit(Point(x, y)) = WorldUnit_Sel) then
